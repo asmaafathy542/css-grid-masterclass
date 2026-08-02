@@ -1,21 +1,28 @@
-# CSS Grid Masterclass
+💠 CSS Grid Masterclass
 
-A responsive magazine-style landing page built entirely with **CSS Grid**, recreating a multi-section layout (hero, promotions, testimonials, and feature highlights) using `grid-template-areas` for full layout control.
+`Frontend` `HTML` `CSS`
 
-## 🔗 Live Demo
-[View Live Site](#) <!-- ضيفي هنا لينك GitHub Pages بعد ما تفعّليه -->
+A responsive magazine-style landing page built entirely with CSS Grid, recreating a multi-section layout using `grid-template-areas` for full layout control.
 
-## ✨ Features
-- Fully built with **CSS Grid** (`grid-template-areas` / `grid-template-columns`)
-- Responsive, magazine-style multi-section layout
-- Custom sections: hero banner, download CTA, testimonials, product highlights, social section, and feature showcase
-- Clean, semantic HTML structure
+🔗 Live Demo: https://asmaafathy542.github.io/css-grid-masterclass/
 
-## 🛠️ Built With
-- HTML5
-- CSS3 (Grid Layout, Flexbox)
+✨ Features Overview
 
-## 📂 Project Structure
-  ├── index.html
-  ├── main.css
-  └── images/
+🖼️ Multi-Section Layout
+- Hero banner, promotions, testimonials, and product highlight sections built with CSS Grid
+
+📱 Responsive Design
+- Layout adapts cleanly across different sections and screen sizes
+
+🎨 Custom Sections
+- Distinct styled blocks: download CTA, social connect, feature showcase, and image-based promo cards
+
+---
+
+🛠️ Tech Stack
+- **HTML5** — structure
+- **CSS3** — Grid & Flexbox layout, responsive styling
+
+---
+
+✨ Built with 💜 by Asmaa Fathy
